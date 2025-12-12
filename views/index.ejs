@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>안채린님의 포트폴리오</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="nav-bar">
+        <button class="nav-btn" onclick="showSection('info')">정보</button>
+        <button class="nav-btn" onclick="showSection('major')">전공</button>
+        <button class="nav-btn" onclick="showSection('school')">학교정보</button>
+    </div>
+
+    <div class="content-container">
+        
+        <div id="welcome-msg">
+            <h2>환영합니다!</h2>
+            <p>상단의 버튼을 눌러 정보를 확인해보세요.</p>
+        </div>
+
+        <div id="section-info" class="hidden">
+            <h2>내 정보</h2>
+            <p><strong>이름:</strong> 안채린</p>
+            <p><strong>전화번호:</strong> 010-3600-6342</p>
+            <p><strong>이메일:</strong> abcde@email.com</p>
+        </div>
+
+        <div id="section-major" class="hidden">
+            <h2>전공 정보</h2>
+            <p><strong>학과명:</strong> 컴퓨터시스템공학과</p>
+            <p><strong>학교:</strong> 
+                <a href="https://www.inhatc.ac.kr/sites/kr/index.do" target="_blank">인하공전 바로가기</a>
+            </p>
+        </div>
+
+        <div id="section-school" class="hidden">
+            <h2>인하공업전문대학</h2>
+            <ul>
+                <li><strong>위치:</strong> 인천광역시 미추홀구 인하로 100</li>
+                <li><strong>비전:</strong> 현장 중심 창의 융합 인재 양성</li>
+                <li><strong>설립:</strong> 1958년 대한민국 기술 교육의 요람</li>
+            </ul>
+            <br>
+            <p>
+                <a href="https://www.inhatc.ac.kr/sites/kr/index.do" target="_blank">
+                    🏫 학교 홈페이지 방문하기
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            // 1. 모든 섹션을 숨김
+            document.getElementById('welcome-msg').style.display = 'none';
+            document.getElementById('section-info').style.display = 'none';
+            document.getElementById('section-major').style.display = 'none';
+            document.getElementById('section-school').style.display = 'none';
+
+            // 2. 선택한 섹션만 보여줌
+            const target = document.getElementById('section-' + sectionId);
+            if (target) {
+                target.style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>
